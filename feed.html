@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="feed.css">
+</head>
+<body>
+           <div class="container">
+        
+
+    <main>
+        <section>
+            <div class="mockup-content">
+            <div class="page-title">
+                <h1>💬 Submit Feedback</h1>
+                <p>We value your opinion! Help us improve your learning experience</p>
+            </div>
+               <div class="form-container">
+                <div class="form-intro">
+                    <h2>Give Your Feedback</h2>
+                    <p>Please fill out the form below to share your thoughts</p>
+                </div>
+
+           
+            <form action="#" method="post">
+               
+                <div class="form-group">
+                  <label for="name">Name:<span class="required">*</span></label>
+                <input type="text" id="name" name="name" required>
+
+                </div>
+               
+                <div class="form-group">
+                  <label for="email">Email:<span class="required">*</span></label><br>
+                  <input type="email" id="email" name="email" required>
+                </div>
+    
+                
+                <div class="form-group">
+                  <label for="rating">Rating (1-5):<span class="required">*</span></label><br>
+                  <input type="number" id="rating" name="rating" min="1" max="5"><br><br>
+                </div>
+            
+                <div class="form-group">
+                 <label>Feedback Type:<span class="required">*</span></label><br>
+                  <div class="radio">
+                    <div class="radio-option">
+                      <input type="radio" id="general" name="feedbackType" value="General" checked>
+                      <label for="general">General</label><br>
+                    </div>
+                    <div class="radio-option">
+                     <input type="radio" id="complaint" name="feedbackType" value="Complaint">
+                     <label for="complaint">Complaint</label><br>
+                    </div>
+                    <div class="radio-option">
+                      <input type="radio" id="suggestion" name="feedbackType" value="Suggestion">
+                      <label for="suggestion">Suggestion</label><br><br>
+                    </div>
+                </div><br>
+
+                      
+                <div class="form-group">
+                  <label for="comments">Comments:<span class="required">*</span></label><br>
+                  <textarea id="comments" name="comments" rows="5" required placeholder="WRITE YOUR Feedback" ></textarea><br><br>
+                </div>
+                 
+            </div>
+               
+                <button type="submit" class="submit-button">Submit Feedback</button>
+            </form></div>
+        </section>
+    </main>
+    
+</body>
+</html>
